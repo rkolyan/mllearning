@@ -1,0 +1,740 @@
+combination,values,frequency,group_size,target_value
+"('event_desc', 'phone_voip_call_state')","(49, 1.0)",1.0,52.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 49, 1.0)",1.0,52.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(49, 0.0, 1.0)",1.0,52.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(49, 1.0, '0')",1.0,52.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 49, 0.0, 1.0)",1.0,52.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 49, 1.0, '0')",1.0,52.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(49, 0.0, 1.0, '0')",1.0,52.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 49, 0.0, 1.0, '0')",1.0,52.0,1
+"('mcc_code', 'pos_cd')","('16', 4.0)",1.0,30.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '16', 4.0)",1.0,30.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '16', 4.0)",1.0,30.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '16', 4.0)",1.0,30.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '16', 4.0)",1.0,30.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '16', 4.0)",1.0,30.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '16', 4.0)",1.0,30.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '16', 4.0)",1.0,30.0,1
+"('event_desc', 'phone_voip_call_state')","(31, 1.0)",1.0,24.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 31, 1.0)",1.0,24.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(31, 0.0, 1.0)",1.0,24.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(31, 1.0, '0')",1.0,24.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 31, 0.0, 1.0)",1.0,24.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 31, 1.0, '0')",1.0,24.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(31, 0.0, 1.0, '0')",1.0,24.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 31, 0.0, 1.0, '0')",1.0,24.0,1
+"('event_desc',)","(35,)",1.0,22.0,1
+"('event_type_nm', 'event_desc')","(16, 35)",1.0,22.0,1
+"('event_type_nm', 'phone_voip_call_state')","(10, 1.0)",1.0,18.0,1
+"('event_type_nm', 'phone_voip_call_state')","(15, 1.0)",1.0,18.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state')","(15, 0.0, 1.0)",1.0,18.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(10, 1.0, '0')",1.0,18.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(15, 1.0, '0')",1.0,18.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(15, 0.0, 1.0, '0')",1.0,18.0,1
+"('event_desc', 'compromised')","(35, '0')",1.0,17.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(16, 35, '0')",1.0,17.0,1
+"('event_desc',)","(90,)",1.0,14.0,1
+"('event_type_nm', 'event_desc')","(14, 90)",1.0,14.0,1
+"('event_desc', 'currency_iso_cd')","(90, 0.0)",1.0,14.0,1
+"('event_desc', 'phone_voip_call_state')","(109, 1.0)",1.0,14.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 90, 0.0)",1.0,14.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(15, 109, 1.0)",1.0,14.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(109, 0.0, 1.0)",1.0,14.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(109, 1.0, '0')",1.0,14.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(15, 109, 0.0, 1.0)",1.0,14.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(15, 109, 1.0, '0')",1.0,14.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(109, 0.0, 1.0, '0')",1.0,14.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(15, 109, 0.0, 1.0, '0')",1.0,14.0,1
+"('event_desc', 'compromised')","(90, '0')",1.0,13.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(14, 90, '0')",1.0,13.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(90, 0.0, '0')",1.0,13.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 90, 0.0, '0')",1.0,13.0,1
+"('mcc_code', 'pos_cd')","('3', 10.0)",1.0,11.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '3', 10.0)",1.0,11.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '3', 10.0)",1.0,11.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '3', 10.0)",1.0,11.0,1
+"('event_desc', 'phone_voip_call_state')","(80, 1.0)",1.0,10.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(10, 80, 1.0)",1.0,10.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(80, 1.0, '0')",1.0,10.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(10, 80, 1.0, '0')",1.0,10.0,1
+"('currency_iso_cd', 'compromised')","(8.0, '0')",1.0,9.0,1
+"('event_type_nm', 'currency_iso_cd', 'compromised')","(14, 8.0, '0')",1.0,9.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(101, 8.0, '0')",1.0,9.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 101, 8.0, '0')",1.0,9.0,1
+"('event_desc', 'web_rdp_connection')","(27, 0.0)",1.0,8.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(15, 27, 0.0)",1.0,8.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(27, 0.0, 0.0)",1.0,8.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(15, 27, 0.0, 0.0)",1.0,8.0,1
+"('event_desc',)","(14,)",1.0,7.0,1
+"('event_type_nm', 'event_desc')","(14, 14)",1.0,7.0,1
+"('event_type_nm', 'phone_voip_call_state')","(4, 1.0)",1.0,7.0,1
+"('event_desc', 'currency_iso_cd')","(14, 0.0)",1.0,7.0,1
+"('event_desc', 'mcc_code')","(68, '19')",1.0,7.0,1
+"('event_desc', 'phone_voip_call_state')","(43, 1.0)",1.0,7.0,1
+"('event_desc', 'phone_voip_call_state')","(77, 1.0)",1.0,7.0,1
+"('event_desc', 'compromised')","(14, '0')",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 14, 0.0)",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 68, '19')",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(4, 77, 1.0)",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(10, 43, 1.0)",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(14, 14, '0')",1.0,7.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(4, 1.0, '0')",1.0,7.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(68, 0.0, '19')",1.0,7.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(14, 0.0, '0')",1.0,7.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(68, '19', 10.0)",1.0,7.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(43, 1.0, '0')",1.0,7.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(77, 1.0, '0')",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 68, 0.0, '19')",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 14, 0.0, '0')",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 68, '19', 10.0)",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(4, 77, 1.0, '0')",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(10, 43, 1.0, '0')",1.0,7.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(68, 0.0, '19', 10.0)",1.0,7.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 68, 0.0, '19', 10.0)",1.0,7.0,1
+"('event_desc',)","(70,)",1.0,6.0,1
+"('event_type_nm', 'event_desc')","(8, 70)",1.0,6.0,1
+"('event_desc', 'mcc_code')","(68, '10')",1.0,6.0,1
+"('event_desc', 'mcc_code')","(68, '3')",1.0,6.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 68, '10')",1.0,6.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 68, '3')",1.0,6.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(68, 0.0, '10')",1.0,6.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(68, 0.0, '3')",1.0,6.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(68, '3', 10.0)",1.0,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 68, 0.0, '10')",1.0,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 68, 0.0, '3')",1.0,6.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 68, '3', 10.0)",1.0,6.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(68, 0.0, '3', 10.0)",1.0,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 68, 0.0, '3', 10.0)",1.0,6.0,1
+"('pos_cd',)","(2.0,)",1.0,5.0,1
+"('event_type_nm', 'pos_cd')","(14, 2.0)",1.0,5.0,1
+"('event_desc', 'mcc_code')","(16, '3')",1.0,5.0,1
+"('event_desc', 'pos_cd')","(68, 2.0)",1.0,5.0,1
+"('currency_iso_cd', 'pos_cd')","(0.0, 2.0)",1.0,5.0,1
+"('mcc_code', 'pos_cd')","('3', 4.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 16, '3')",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 68, 2.0)",1.0,5.0,1
+"('event_type_nm', 'currency_iso_cd', 'pos_cd')","(14, 0.0, 2.0)",1.0,5.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '3', 4.0)",1.0,5.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(16, 0.0, '3')",1.0,5.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(68, 0.0, 2.0)",1.0,5.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(16, '3', 10.0)",1.0,5.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(68, '10', 10.0)",1.0,5.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '3', 4.0)",1.0,5.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '3', 4.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 16, 0.0, '3')",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 68, 0.0, 2.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 16, '3', 10.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 68, '10', 10.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '3', 4.0)",1.0,5.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '3', 4.0)",1.0,5.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(16, 0.0, '3', 10.0)",1.0,5.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(68, 0.0, '10', 10.0)",1.0,5.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '3', 4.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 16, 0.0, '3', 10.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 68, 0.0, '10', 10.0)",1.0,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '3', 4.0)",1.0,5.0,1
+"('event_type_nm', 'compromised')","(14, '4')",1.0,4.0,1
+"('event_desc', 'phone_voip_call_state')","(12, 1.0)",1.0,4.0,1
+"('event_desc', 'phone_voip_call_state')","(27, 1.0)",1.0,4.0,1
+"('event_desc', 'compromised')","(82, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(12, 12, 1.0)",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(15, 27, 1.0)",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(14, 82, '0')",1.0,4.0,1
+"('event_type_nm', 'currency_iso_cd', 'compromised')","(14, 0.0, '4')",1.0,4.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(27, 0.0, 1.0)",1.0,4.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(82, 0.0, '0')",1.0,4.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(12, 1.0, '0')",1.0,4.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(27, 1.0, '0')",1.0,4.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(119, 1.0, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(15, 27, 0.0, 1.0)",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 82, 0.0, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(8, 119, 1.0, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(12, 12, 1.0, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(15, 27, 1.0, '0')",1.0,4.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(27, 0.0, 1.0, '0')",1.0,4.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(119, 0.0, 1.0, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(8, 119, 0.0, 1.0, '0')",1.0,4.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(15, 27, 0.0, 1.0, '0')",1.0,4.0,1
+"('event_desc',)","(58,)",1.0,3.0,1
+"('event_type_nm', 'event_desc')","(8, 58)",1.0,3.0,1
+"('event_desc', 'phone_voip_call_state')","(23, 1.0)",1.0,3.0,1
+"('event_desc', 'web_rdp_connection')","(59, 0.0)",1.0,3.0,1
+"('event_desc', 'compromised')","(36, '4')",1.0,3.0,1
+"('mcc_code', 'pos_cd')","('11', 1.0)",1.0,3.0,1
+"('mcc_code', 'pos_cd')","('14', 4.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(11, 23, 1.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(8, 59, 0.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(14, 36, '4')",1.0,3.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(2, '10', 1.0)",1.0,3.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '11', 1.0)",1.0,3.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '14', 4.0)",1.0,3.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(36, 0.0, '4')",1.0,3.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '11', 1.0)",1.0,3.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '14', 4.0)",1.0,3.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(88, '10', 1.0)",1.0,3.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(23, 1.0, '0')",1.0,3.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '11', 1.0)",1.0,3.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '14', 4.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 36, 0.0, '4')",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(2, 88, '10', 1.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '11', 1.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '14', 4.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(11, 23, 1.0, '0')",1.0,3.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(2, 0.0, '10', 1.0)",1.0,3.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '11', 1.0)",1.0,3.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '14', 4.0)",1.0,3.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '11', 1.0)",1.0,3.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '14', 4.0)",1.0,3.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(88, 0.0, '10', 1.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(2, 88, 0.0, '10', 1.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '11', 1.0)",1.0,3.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '14', 4.0)",1.0,3.0,1
+"('event_type_nm', 'mcc_code')","(2, '18')",1.0,2.0,1
+"('event_desc', 'currency_iso_cd')","(118, 0.0)",1.0,2.0,1
+"('event_desc', 'mcc_code')","(88, '18')",1.0,2.0,1
+"('event_desc', 'pos_cd')","(118, 3.0)",1.0,2.0,1
+"('event_desc', 'phone_voip_call_state')","(100, 0.0)",1.0,2.0,1
+"('event_desc', 'phone_voip_call_state')","(125, 1.0)",1.0,2.0,1
+"('event_desc', 'web_rdp_connection')","(8, 0.0)",1.0,2.0,1
+"('currency_iso_cd', 'phone_voip_call_state')","(8.0, 0.0)",1.0,2.0,1
+"('mcc_code', 'pos_cd')","('17', 4.0)",1.0,2.0,1
+"('mcc_code', 'pos_cd')","('19', 4.0)",1.0,2.0,1
+"('mcc_code', 'pos_cd')","('9', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(0, 118, 0.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(2, 88, '18')",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(0, 118, 3.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 100, 0.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(16, 125, 1.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(15, 8, 0.0)",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(2, 0.0, '18')",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state')","(14, 8.0, 0.0)",1.0,2.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(2, '18', 1.0)",1.0,2.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '17', 4.0)",1.0,2.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '19', 4.0)",1.0,2.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '9', 4.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(88, 0.0, '18')",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(118, 0.0, 3.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(100, 0.0, 0.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(101, 8.0, 0.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(8, 0.0, 0.0)",1.0,2.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(44, '10', 1.0)",1.0,2.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '17', 4.0)",1.0,2.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '19', 4.0)",1.0,2.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '9', 4.0)",1.0,2.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(88, '18', 1.0)",1.0,2.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(100, 0.0, '0')",1.0,2.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(125, 1.0, '0')",1.0,2.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '17', 4.0)",1.0,2.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '19', 4.0)",1.0,2.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '9', 4.0)",1.0,2.0,1
+"('currency_iso_cd', 'phone_voip_call_state', 'compromised')","(8.0, 0.0, '0')",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(2, 88, 0.0, '18')",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(0, 118, 0.0, 3.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 100, 0.0, 0.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 101, 8.0, 0.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(15, 8, 0.0, 0.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(2, 88, '18', 1.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 44, '10', 1.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '17', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '19', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '9', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 100, 0.0, '0')",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(16, 125, 1.0, '0')",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(2, 0.0, '18', 1.0)",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '17', 4.0)",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '19', 4.0)",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '9', 4.0)",1.0,2.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 8.0, 0.0, '0')",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(44, 0.0, '10', 1.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '17', 4.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '19', 4.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '9', 4.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(88, 0.0, '18', 1.0)",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(100, 0.0, 0.0, '0')",1.0,2.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(101, 8.0, 0.0, '0')",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(2, 88, 0.0, '18', 1.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 44, 0.0, '10', 1.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '17', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '19', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '9', 4.0)",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 100, 0.0, 0.0, '0')",1.0,2.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 101, 8.0, 0.0, '0')",1.0,2.0,1
+"('mcc_code', 'pos_cd')","('16', 1.0)",0.9835953520164047,1463.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '16', 1.0)",0.9835953520164047,1463.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '16', 1.0)",0.9835953520164047,1463.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '16', 1.0)",0.9835953520164047,1463.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '16', 1.0)",0.9835953520164047,1463.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '16', 1.0)",0.9835953520164047,1463.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '16', 1.0)",0.9835953520164047,1463.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '16', 1.0)",0.9835953520164047,1463.0,1
+"('mcc_code',)","('16',)",0.9829378832311384,3751.0,1
+"('event_type_nm', 'mcc_code')","(14, '16')",0.9829378832311384,3751.0,1
+"('event_desc', 'mcc_code')","(75, '16')",0.9829378832311384,3751.0,1
+"('currency_iso_cd', 'mcc_code')","(0.0, '16')",0.9829378832311384,3751.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '16')",0.9829378832311384,3751.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(14, 0.0, '16')",0.9829378832311384,3751.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '16')",0.9829378832311384,3751.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '16')",0.9829378832311384,3751.0,1
+"('pos_cd',)","(4.0,)",0.9827586206896551,58.0,1
+"('event_type_nm', 'pos_cd')","(14, 4.0)",0.9827586206896551,58.0,1
+"('event_desc', 'pos_cd')","(75, 4.0)",0.9827586206896551,58.0,1
+"('currency_iso_cd', 'pos_cd')","(0.0, 4.0)",0.9827586206896551,58.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 75, 4.0)",0.9827586206896551,58.0,1
+"('event_type_nm', 'currency_iso_cd', 'pos_cd')","(14, 0.0, 4.0)",0.9827586206896551,58.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(75, 0.0, 4.0)",0.9827586206896551,58.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 75, 0.0, 4.0)",0.9827586206896551,58.0,1
+"('event_desc',)","(41,)",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc')","(14, 41)",0.9722222222222222,36.0,1
+"('event_desc', 'currency_iso_cd')","(41, 0.0)",0.9722222222222222,36.0,1
+"('event_desc', 'mcc_code')","(41, '10')",0.9722222222222222,36.0,1
+"('event_desc', 'pos_cd')","(41, 10.0)",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 41, 0.0)",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 41, '10')",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 41, 10.0)",0.9722222222222222,36.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(41, 0.0, '10')",0.9722222222222222,36.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(41, 0.0, 10.0)",0.9722222222222222,36.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(41, '10', 10.0)",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 41, 0.0, '10')",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 41, 0.0, 10.0)",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 41, '10', 10.0)",0.9722222222222222,36.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(41, 0.0, '10', 10.0)",0.9722222222222222,36.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 41, 0.0, '10', 10.0)",0.9722222222222222,36.0,1
+"('event_desc',)","(27,)",0.9629629629629629,27.0,1
+"('event_type_nm', 'event_desc')","(15, 27)",0.9629629629629629,27.0,1
+"('event_desc', 'currency_iso_cd')","(27, 0.0)",0.9629629629629629,27.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(15, 27, 0.0)",0.9629629629629629,27.0,1
+"('mcc_code',)","('3',)",0.9560439560439561,1001.0,1
+"('event_type_nm', 'mcc_code')","(14, '3')",0.9560439560439561,1001.0,1
+"('currency_iso_cd', 'mcc_code')","(0.0, '3')",0.956,1000.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(14, 0.0, '3')",0.956,1000.0,1
+"('event_desc', 'mcc_code')","(75, '3')",0.9555555555555556,990.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '3')",0.9555555555555556,990.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '3')",0.9555106167846309,989.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '3')",0.9555106167846309,989.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '10', 3.0)",0.9523809523809523,21.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '10', 3.0)",0.9523809523809523,21.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '10', 3.0)",0.9523809523809523,21.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '10', 3.0)",0.9523809523809523,21.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '10')",0.9482288828337875,367.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '10')",0.9482288828337875,367.0,1
+"('mcc_code', 'pos_cd')","('16', 3.0)",0.946236559139785,93.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '16', 3.0)",0.946236559139785,93.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '16', 3.0)",0.946236559139785,93.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '16', 3.0)",0.946236559139785,93.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '16', 3.0)",0.946236559139785,93.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '16', 3.0)",0.946236559139785,93.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '16', 3.0)",0.946236559139785,93.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '16', 3.0)",0.946236559139785,93.0,1
+"('event_desc', 'mcc_code')","(75, '10')",0.9456521739130435,368.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '10')",0.9456521739130435,368.0,1
+"('mcc_code', 'pos_cd')","('3', 1.0)",0.9433384379785605,653.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '3', 1.0)",0.9433384379785605,653.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '3', 1.0)",0.9433384379785605,653.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '3', 1.0)",0.9433384379785605,653.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '3', 1.0)",0.9432515337423313,652.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '3', 1.0)",0.9432515337423313,652.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '3', 1.0)",0.9432515337423313,652.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '3', 1.0)",0.9432515337423313,652.0,1
+"('event_desc', 'phone_voip_call_state')","(56, 1.0)",0.9389400921658986,868.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(56, 1.0, '0')",0.9389400921658986,868.0,1
+"('event_type_nm', 'phone_voip_call_state')","(7, 1.0)",0.9388696655132641,867.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(7, 56, 1.0)",0.9388696655132641,867.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(7, 1.0, '0')",0.9388696655132641,867.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(7, 56, 1.0, '0')",0.9388696655132641,867.0,1
+"('event_desc', 'pos_cd')","(73, 1.0)",0.937100737100737,2035.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 73, 1.0)",0.937100737100737,2035.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(73, 0.0, 1.0)",0.937100737100737,2035.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(73, '10', 1.0)",0.937100737100737,2035.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 73, 0.0, 1.0)",0.937100737100737,2035.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 73, '10', 1.0)",0.937100737100737,2035.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(73, 0.0, '10', 1.0)",0.937100737100737,2035.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 73, 0.0, '10', 1.0)",0.937100737100737,2035.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(14, 0.0, '10')",0.9361111111111111,2520.0,1
+"('event_type_nm', 'mcc_code')","(14, '10')",0.935739785799286,2521.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '10', 1.0)",0.9356884057971014,2208.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '10', 1.0)",0.9356884057971014,2208.0,1
+"('event_desc',)","(73,)",0.9344978165938864,2061.0,1
+"('event_type_nm', 'event_desc')","(14, 73)",0.9344978165938864,2061.0,1
+"('event_desc', 'currency_iso_cd')","(73, 0.0)",0.9344978165938864,2061.0,1
+"('event_desc', 'mcc_code')","(73, '10')",0.9344978165938864,2061.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 73, 0.0)",0.9344978165938864,2061.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 73, '10')",0.9344978165938864,2061.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(73, 0.0, '10')",0.9344978165938864,2061.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 73, 0.0, '10')",0.9344978165938864,2061.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '10', 3.0)",0.9333333333333333,30.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '10', 3.0)",0.9333333333333333,30.0,1
+"('event_desc', 'compromised')","(27, '0')",0.9333333333333333,15.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(15, 27, '0')",0.9333333333333333,15.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(27, 0.0, '0')",0.9333333333333333,15.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(15, 27, 0.0, '0')",0.9333333333333333,15.0,1
+"('mcc_code', 'pos_cd')","('10', 10.0)",0.9325842696629213,89.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '10', 10.0)",0.9325842696629213,89.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '10', 10.0)",0.9318181818181818,88.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '10', 10.0)",0.9318181818181818,88.0,1
+"('phone_voip_call_state', 'compromised')","(1.0, '0')",0.9286684782608695,1472.0,1
+"('mcc_code', 'pos_cd')","('19', 10.0)",0.9285714285714286,42.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '19', 10.0)",0.9285714285714286,42.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '19', 10.0)",0.9285714285714286,42.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '19', 10.0)",0.9285714285714286,42.0,1
+"('event_desc', 'web_rdp_connection')","(91, 1.0)",0.9285714285714286,14.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(14, 91, 1.0)",0.9285714285714286,14.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(91, 0.0, 1.0)",0.9285714285714286,14.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(14, 91, 0.0, 1.0)",0.9285714285714286,14.0,1
+"('phone_voip_call_state',)","(1.0,)",0.9274576271186441,1475.0,1
+"('mcc_code', 'pos_cd')","('3', 3.0)",0.926829268292683,41.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '3', 3.0)",0.926829268292683,41.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '3', 3.0)",0.926829268292683,41.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '3', 3.0)",0.926829268292683,41.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '3', 3.0)",0.926829268292683,41.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '3', 3.0)",0.926829268292683,41.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '3', 3.0)",0.926829268292683,41.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '3', 3.0)",0.926829268292683,41.0,1
+"('event_desc', 'compromised')","(7, '0')",0.9259259259259259,27.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(16, 7, '0')",0.9259259259259259,27.0,1
+"('event_desc', 'phone_voip_call_state')","(101, 1.0)",0.925,40.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 101, 1.0)",0.925,40.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(101, 0.0, 1.0)",0.925,40.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(101, 1.0, '0')",0.925,40.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 101, 0.0, 1.0)",0.925,40.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 101, 1.0, '0')",0.925,40.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(101, 0.0, 1.0, '0')",0.925,40.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 101, 0.0, 1.0, '0')",0.925,40.0,1
+"('event_desc', 'phone_voip_call_state')","(40, 1.0)",0.9230769230769231,13.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 40, 1.0)",0.9230769230769231,13.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(40, 0.0, 1.0)",0.9230769230769231,13.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(40, 1.0, '0')",0.9230769230769231,13.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 40, 0.0, 1.0)",0.9230769230769231,13.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 40, 1.0, '0')",0.9230769230769231,13.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(40, 0.0, 1.0, '0')",0.9230769230769231,13.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 40, 0.0, 1.0, '0')",0.9230769230769231,13.0,1
+"('event_desc', 'phone_voip_call_state')","(113, 1.0)",0.9210526315789473,38.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 113, 1.0)",0.9210526315789473,38.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(113, 0.0, 1.0)",0.9210526315789473,38.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 113, 0.0, 1.0)",0.9210526315789473,38.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(113, 1.0, '0')",0.918918918918919,37.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 113, 1.0, '0')",0.918918918918919,37.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(113, 0.0, 1.0, '0')",0.918918918918919,37.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 113, 0.0, 1.0, '0')",0.918918918918919,37.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '10', 1.0)",0.9181286549707602,171.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '10', 1.0)",0.9181286549707602,171.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '10', 1.0)",0.9181286549707602,171.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '10', 1.0)",0.9181286549707602,171.0,1
+"('currency_iso_cd', 'phone_voip_call_state', 'compromised')","(0.0, 1.0, '0')",0.9174311926605505,545.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(14, 1.0, '0')",0.9170731707317074,410.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 0.0, 1.0, '0')",0.9170731707317074,410.0,1
+"('event_type_nm', 'phone_voip_call_state')","(14, 1.0)",0.9150485436893204,412.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state')","(14, 0.0, 1.0)",0.9150485436893204,412.0,1
+"('currency_iso_cd', 'phone_voip_call_state')","(0.0, 1.0)",0.9142335766423357,548.0,1
+"('mcc_code', 'pos_cd')","('10', 1.0)",0.9137785291631445,2366.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '10', 1.0)",0.9137785291631445,2366.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '19', 10.0)",0.9117647058823529,34.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '19', 10.0)",0.9117647058823529,34.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '19', 10.0)",0.9117647058823529,34.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '19', 10.0)",0.9117647058823529,34.0,1
+"('event_desc', 'phone_voip_call_state')","(42, 1.0)",0.9072164948453608,97.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 42, 1.0)",0.9072164948453608,97.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(42, 0.0, 1.0)",0.9072164948453608,97.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(42, 1.0, '0')",0.9072164948453608,97.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 42, 0.0, 1.0)",0.9072164948453608,97.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 42, 1.0, '0')",0.9072164948453608,97.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(42, 0.0, 1.0, '0')",0.9072164948453608,97.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 42, 0.0, 1.0, '0')",0.9072164948453608,97.0,1
+"('event_desc',)","(7,)",0.90625,32.0,1
+"('event_type_nm', 'event_desc')","(16, 7)",0.90625,32.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(8, 1.0, '0')",0.905982905982906,117.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(8, 0.0, 1.0, '0')",0.905982905982906,117.0,1
+"('event_desc', 'phone_voip_call_state')","(63, 1.0)",0.9047619047619048,21.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 63, 1.0)",0.9047619047619048,21.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(63, 0.0, 1.0)",0.9047619047619048,21.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(63, 1.0, '0')",0.9047619047619048,21.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 63, 0.0, 1.0)",0.9047619047619048,21.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 63, 1.0, '0')",0.9047619047619048,21.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(63, 0.0, 1.0, '0')",0.9047619047619048,21.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 63, 0.0, 1.0, '0')",0.9047619047619048,21.0,1
+"('event_desc', 'phone_voip_call_state')","(86, 1.0)",0.9026548672566371,113.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(8, 86, 1.0)",0.9026548672566371,113.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(86, 0.0, 1.0)",0.9026548672566371,113.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(86, 1.0, '0')",0.9026548672566371,113.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(8, 86, 0.0, 1.0)",0.9026548672566371,113.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(8, 86, 1.0, '0')",0.9026548672566371,113.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(86, 0.0, 1.0, '0')",0.9026548672566371,113.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(8, 86, 0.0, 1.0, '0')",0.9026548672566371,113.0,1
+"('event_desc',)","(61,)",0.9,20.0,1
+"('event_type_nm', 'event_desc')","(8, 61)",0.9,20.0,1
+"('event_desc',)","(81,)",0.9,10.0,1
+"('event_type_nm', 'event_desc')","(16, 81)",0.9,10.0,1
+"('event_type_nm', 'phone_voip_call_state')","(8, 1.0)",0.8983050847457628,118.0,1
+"('event_type_nm', 'currency_iso_cd', 'phone_voip_call_state')","(8, 0.0, 1.0)",0.8983050847457628,118.0,1
+"('pos_cd',)","(10.0,)",0.8961038961038961,154.0,1
+"('currency_iso_cd', 'pos_cd')","(0.0, 10.0)",0.8961038961038961,154.0,1
+"('event_type_nm', 'currency_iso_cd', 'pos_cd')","(14, 0.0, 1.0)",0.8958823529411765,6800.0,1
+"('event_type_nm', 'pos_cd')","(14, 1.0)",0.8957812729678083,6803.0,1
+"('event_type_nm', 'pos_cd')","(14, 10.0)",0.8954248366013072,153.0,1
+"('event_type_nm', 'currency_iso_cd', 'pos_cd')","(14, 0.0, 10.0)",0.8954248366013072,153.0,1
+"('event_desc',)","(103,)",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc')","(14, 103)",0.8936170212765957,47.0,1
+"('event_desc', 'currency_iso_cd')","(103, 0.0)",0.8936170212765957,47.0,1
+"('event_desc', 'mcc_code')","(103, '10')",0.8936170212765957,47.0,1
+"('event_desc', 'pos_cd')","(103, 10.0)",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 103, 0.0)",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 103, '10')",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 103, 10.0)",0.8936170212765957,47.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(103, 0.0, '10')",0.8936170212765957,47.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(103, 0.0, 10.0)",0.8936170212765957,47.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(103, '10', 10.0)",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 103, 0.0, '10')",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 103, 0.0, 10.0)",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 103, '10', 10.0)",0.8936170212765957,47.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(103, 0.0, '10', 10.0)",0.8936170212765957,47.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 103, 0.0, '10', 10.0)",0.8936170212765957,47.0,1
+"('event_desc', 'pos_cd')","(75, 10.0)",0.8918918918918919,37.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 75, 10.0)",0.8918918918918919,37.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(75, 0.0, 10.0)",0.8918918918918919,37.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 75, 0.0, 10.0)",0.8918918918918919,37.0,1
+"('event_desc', 'phone_voip_call_state')","(36, 1.0)",0.8898305084745762,118.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 36, 1.0)",0.8898305084745762,118.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(36, 0.0, 1.0)",0.8898305084745762,118.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(36, 1.0, '0')",0.8898305084745762,118.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 36, 0.0, 1.0)",0.8898305084745762,118.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 36, 1.0, '0')",0.8898305084745762,118.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(36, 0.0, 1.0, '0')",0.8898305084745762,118.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 36, 0.0, 1.0, '0')",0.8898305084745762,118.0,1
+"('currency_iso_cd', 'pos_cd')","(0.0, 1.0)",0.8890165111270639,6965.0,1
+"('pos_cd',)","(1.0,)",0.8889207807118255,6968.0,1
+"('event_desc', 'pos_cd')","(73, 3.0)",0.8888888888888888,9.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 73, 3.0)",0.8888888888888888,9.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(73, 0.0, 3.0)",0.8888888888888888,9.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(73, '10', 3.0)",0.8888888888888888,9.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 73, 0.0, 3.0)",0.8888888888888888,9.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 73, '10', 3.0)",0.8888888888888888,9.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(73, 0.0, '10', 3.0)",0.8888888888888888,9.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 73, 0.0, '10', 3.0)",0.8888888888888888,9.0,1
+"('event_desc', 'compromised')","(12, '0')",0.8867924528301887,53.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(12, 12, '0')",0.8867924528301887,53.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(75, 0.0, 1.0)",0.8817295464179737,4718.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 75, 0.0, 1.0)",0.8817295464179737,4718.0,1
+"('event_desc', 'pos_cd')","(75, 1.0)",0.8815928828638,4721.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 75, 1.0)",0.8815928828638,4721.0,1
+"('event_desc', 'web_rdp_connection')","(31, 1.0)",0.875,16.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(14, 31, 1.0)",0.875,16.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(31, 0.0, 1.0)",0.875,16.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(14, 31, 0.0, 1.0)",0.875,16.0,1
+"('compromised',)","('4',)",0.875,8.0,1
+"('event_type_nm', 'phone_voip_call_state')","(6, 1.0)",0.875,8.0,1
+"('event_desc', 'phone_voip_call_state')","(38, 1.0)",0.875,8.0,1
+"('event_desc', 'compromised')","(81, '0')",0.875,8.0,1
+"('mcc_code', 'pos_cd')","('17', 8.0)",0.875,8.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(6, 38, 1.0)",0.875,8.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(16, 81, '0')",0.875,8.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '17', 8.0)",0.875,8.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(6, 1.0, '0')",0.875,8.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(38, 1.0, '0')",0.875,8.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '17', 8.0)",0.875,8.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(6, 38, 1.0, '0')",0.875,8.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '17', 8.0)",0.875,8.0,1
+"('mcc_code', 'pos_cd')","('18', 1.0)",0.8648648648648649,407.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '18', 1.0)",0.8648648648648649,407.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '18', 1.0)",0.8641975308641975,405.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '18', 1.0)",0.8641975308641975,405.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '18', 1.0)",0.8641975308641975,405.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '18', 1.0)",0.8641975308641975,405.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '18', 1.0)",0.8641975308641975,405.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '18', 1.0)",0.8641975308641975,405.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '5', 1.0)",0.8571428571428571,14.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '5', 1.0)",0.8571428571428571,14.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '5', 1.0)",0.8571428571428571,14.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '5', 1.0)",0.8571428571428571,14.0,1
+"('currency_iso_cd', 'compromised')","(0.0, '4')",0.8571428571428571,7.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '17', 8.0)",0.8571428571428571,7.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '17', 8.0)",0.8571428571428571,7.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '17', 8.0)",0.8571428571428571,7.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '17', 8.0)",0.8571428571428571,7.0,1
+"('event_desc', 'web_rdp_connection')","(106, 1.0)",0.85,20.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(10, 106, 1.0)",0.85,20.0,1
+"('mcc_code', 'pos_cd')","('19', 1.0)",0.8448275862068966,754.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '19', 1.0)",0.8448275862068966,754.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '19', 1.0)",0.8448275862068966,754.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '19', 1.0)",0.8448275862068966,754.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '19', 1.0)",0.8448275862068966,754.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '19', 1.0)",0.8448275862068966,754.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '19', 1.0)",0.8448275862068966,754.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '19', 1.0)",0.8448275862068966,754.0,1
+"('event_desc', 'mcc_code')","(75, '18')",0.8433962264150944,530.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '18')",0.8433962264150944,530.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '18')",0.8433962264150944,530.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '18')",0.8433962264150944,530.0,1
+"('event_desc', 'compromised')","(31, '0')",0.8426395939086294,1182.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(14, 31, '0')",0.8426395939086294,1182.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(31, 0.0, '0')",0.8426395939086294,1182.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 31, 0.0, '0')",0.8426395939086294,1182.0,1
+"('event_desc',)","(68,)",0.8421052631578947,38.0,1
+"('event_type_nm', 'event_desc')","(14, 68)",0.8421052631578947,38.0,1
+"('event_desc', 'currency_iso_cd')","(68, 0.0)",0.8421052631578947,38.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 68, 0.0)",0.8421052631578947,38.0,1
+"('mcc_code',)","('18',)",0.8411214953271028,535.0,1
+"('currency_iso_cd', 'mcc_code')","(0.0, '18')",0.8411214953271028,535.0,1
+"('event_type_nm', 'mcc_code')","(14, '18')",0.8405253283302064,533.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(14, 0.0, '18')",0.8405253283302064,533.0,1
+"('event_desc', 'pos_cd')","(68, 10.0)",0.84,25.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 68, 10.0)",0.84,25.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(68, 0.0, 10.0)",0.84,25.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 68, 0.0, 10.0)",0.84,25.0,1
+"('event_desc', 'currency_iso_cd')","(8, 0.0)",0.8333333333333334,18.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(15, 8, 0.0)",0.8333333333333334,18.0,1
+"('event_desc',)","(82,)",0.8333333333333334,6.0,1
+"('pos_cd',)","(11.0,)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc')","(14, 82)",0.8333333333333334,6.0,1
+"('event_type_nm', 'pos_cd')","(14, 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'phone_voip_call_state')","(16, 1.0)",0.8333333333333334,6.0,1
+"('event_desc', 'currency_iso_cd')","(82, 0.0)",0.8333333333333334,6.0,1
+"('event_desc', 'pos_cd')","(68, 16.0)",0.8333333333333334,6.0,1
+"('event_desc', 'pos_cd')","(75, 11.0)",0.8333333333333334,6.0,1
+"('currency_iso_cd', 'pos_cd')","(0.0, 11.0)",0.8333333333333334,6.0,1
+"('mcc_code', 'pos_cd')","('17', 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 82, 0.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 68, 16.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'pos_cd')","(14, 75, 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'currency_iso_cd', 'pos_cd')","(14, 0.0, 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '17', 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(16, 1.0, '0')",0.8333333333333334,6.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(68, 0.0, 16.0)",0.8333333333333334,6.0,1
+"('event_desc', 'currency_iso_cd', 'pos_cd')","(75, 0.0, 11.0)",0.8333333333333334,6.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '17', 11.0)",0.8333333333333334,6.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '17', 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 68, 0.0, 16.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'pos_cd')","(14, 75, 0.0, 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '17', 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '17', 11.0)",0.8333333333333334,6.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '17', 11.0)",0.8333333333333334,6.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '17', 11.0)",0.8333333333333334,6.0,1
+"('event_desc',)","(29,)",0.8300653594771242,459.0,1
+"('event_type_nm', 'event_desc')","(14, 29)",0.8300653594771242,459.0,1
+"('event_desc', 'currency_iso_cd')","(29, 0.0)",0.8300653594771242,459.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 29, 0.0)",0.8300653594771242,459.0,1
+"('event_desc',)","(12,)",0.8292682926829268,82.0,1
+"('event_type_nm', 'event_desc')","(12, 12)",0.8292682926829268,82.0,1
+"('event_type_nm', 'mcc_code')","(14, '19')",0.8252267106347898,1213.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(14, 0.0, '19')",0.8252267106347898,1213.0,1
+"('mcc_code',)","('19',)",0.8245469522240527,1214.0,1
+"('currency_iso_cd', 'mcc_code')","(0.0, '19')",0.8245469522240527,1214.0,1
+"('event_desc', 'mcc_code')","(75, '19')",0.8240663900414937,1205.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '19')",0.8240663900414937,1205.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '19')",0.8240663900414937,1205.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '19')",0.8240663900414937,1205.0,1
+"('event_desc',)","(31,)",0.8214503351614869,1641.0,1
+"('event_type_nm', 'event_desc')","(14, 31)",0.8214503351614869,1641.0,1
+"('event_desc', 'currency_iso_cd')","(31, 0.0)",0.8214503351614869,1641.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 31, 0.0)",0.8214503351614869,1641.0,1
+"('event_type_nm', 'compromised')","(12, '0')",0.8202247191011236,89.0,1
+"('mcc_code', 'pos_cd')","('14', 1.0)",0.8169014084507042,71.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '14', 1.0)",0.8169014084507042,71.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '14', 1.0)",0.8169014084507042,71.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '14', 1.0)",0.8169014084507042,71.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '14', 1.0)",0.8169014084507042,71.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '14', 1.0)",0.8169014084507042,71.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '14', 1.0)",0.8169014084507042,71.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '14', 1.0)",0.8169014084507042,71.0,1
+"('event_desc', 'phone_voip_call_state')","(31, 0.0)",0.8100890207715133,337.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(14, 31, 0.0)",0.8100890207715133,337.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(31, 0.0, 0.0)",0.8100890207715133,337.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(14, 31, 0.0, 0.0)",0.8100890207715133,337.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(31, 0.0, '0')",0.8095238095238095,336.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(14, 31, 0.0, '0')",0.8095238095238095,336.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(31, 0.0, 0.0, '0')",0.8095238095238095,336.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(14, 31, 0.0, 0.0, '0')",0.8095238095238095,336.0,1
+"('event_desc', 'web_rdp_connection')","(119, 0.0)",0.803030303030303,66.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(8, 119, 0.0)",0.803030303030303,66.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(119, 0.0, 0.0)",0.803030303030303,66.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(8, 119, 0.0, 0.0)",0.803030303030303,66.0,1
+"('event_desc', 'compromised')","(119, '0')",0.8,95.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(8, 119, '0')",0.8,95.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(119, 0.0, '0')",0.8,95.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(8, 119, 0.0, '0')",0.8,95.0,1
+"('mcc_code',)","('12',)",0.8,35.0,1
+"('event_type_nm', 'mcc_code')","(14, '12')",0.8,35.0,1
+"('event_desc', 'mcc_code')","(75, '12')",0.8,35.0,1
+"('currency_iso_cd', 'mcc_code')","(0.0, '12')",0.8,35.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '12')",0.8,35.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code')","(14, 0.0, '12')",0.8,35.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '12')",0.8,35.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '12')",0.8,35.0,1
+"('event_desc', 'phone_voip_call_state')","(18, 0.0)",0.8,25.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(8, 18, 0.0)",0.8,25.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(18, 0.0, 0.0)",0.8,25.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(18, 0.0, '0')",0.8,25.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(8, 18, 0.0, 0.0)",0.8,25.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(8, 18, 0.0, '0')",0.8,25.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(18, 0.0, 0.0, '0')",0.8,25.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(8, 18, 0.0, 0.0, '0')",0.8,25.0,1
+"('event_desc', 'mcc_code')","(75, '5')",0.8,20.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '5')",0.8,20.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '5')",0.8,20.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '5')",0.8,20.0,1
+"('event_desc',)","(57,)",0.8,5.0,1
+"('event_type_nm', 'event_desc')","(16, 57)",0.8,5.0,1
+"('event_desc', 'phone_voip_call_state')","(119, 1.0)",0.8,5.0,1
+"('event_desc', 'compromised')","(57, '0')",0.8,5.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(8, 119, 1.0)",0.8,5.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(16, 57, '0')",0.8,5.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(119, 0.0, 1.0)",0.8,5.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '5', 3.0)",0.8,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(8, 119, 0.0, 1.0)",0.8,5.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '5', 3.0)",0.8,5.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '5', 3.0)",0.8,5.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '5', 3.0)",0.8,5.0,1
+"('event_desc',)","(119,)",0.7954545454545454,176.0,1
+"('event_type_nm', 'event_desc')","(8, 119)",0.7954545454545454,176.0,1
+"('event_desc', 'currency_iso_cd')","(119, 0.0)",0.7954545454545454,176.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(8, 119, 0.0)",0.7954545454545454,176.0,1
+"('event_type_nm', 'phone_voip_call_state')","(11, 1.0)",0.7857142857142857,14.0,1
+"('event_type_nm', 'phone_voip_call_state', 'compromised')","(11, 1.0, '0')",0.7857142857142857,14.0,1
+"('event_desc', 'compromised')","(113, '0')",0.781038374717833,443.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(14, 113, '0')",0.781038374717833,443.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(113, 0.0, '0')",0.781038374717833,443.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(14, 113, 0.0, '0')",0.781038374717833,443.0,1
+"('event_desc',)","(16,)",0.7777777777777778,9.0,1
+"('event_type_nm', 'event_desc')","(14, 16)",0.7777777777777778,9.0,1
+"('event_desc', 'currency_iso_cd')","(16, 0.0)",0.7777777777777778,9.0,1
+"('event_desc', 'phone_voip_call_state')","(7, 0.0)",0.7777777777777778,9.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 16, 0.0)",0.7777777777777778,9.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(16, 7, 0.0)",0.7777777777777778,9.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(7, 0.0, '0')",0.7777777777777778,9.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(16, 7, 0.0, '0')",0.7777777777777778,9.0,1
+"('event_type_nm', 'compromised')","(15, '0')",0.7685589519650655,229.0,1
+"('event_type_nm', 'currency_iso_cd', 'compromised')","(15, 0.0, '0')",0.7685589519650655,229.0,1
+"('event_desc', 'web_rdp_connection')","(31, 0.0)",0.7675070028011205,357.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(14, 31, 0.0)",0.7675070028011205,357.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(31, 0.0, 0.0)",0.7675070028011205,357.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(14, 31, 0.0, 0.0)",0.7675070028011205,357.0,1
+"('event_desc', 'phone_voip_call_state')","(119, 0.0)",0.7666666666666667,30.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state')","(8, 119, 0.0)",0.7666666666666667,30.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(119, 0.0, 0.0)",0.7666666666666667,30.0,1
+"('event_desc', 'phone_voip_call_state', 'compromised')","(119, 0.0, '0')",0.7666666666666667,30.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state')","(8, 119, 0.0, 0.0)",0.7666666666666667,30.0,1
+"('event_type_nm', 'event_desc', 'phone_voip_call_state', 'compromised')","(8, 119, 0.0, '0')",0.7666666666666667,30.0,1
+"('event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(119, 0.0, 0.0, '0')",0.7666666666666667,30.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'phone_voip_call_state', 'compromised')","(8, 119, 0.0, 0.0, '0')",0.7666666666666667,30.0,1
+"('event_desc', 'compromised')","(109, '0')",0.7607655502392344,209.0,1
+"('event_type_nm', 'event_desc', 'compromised')","(15, 109, '0')",0.7607655502392344,209.0,1
+"('event_desc', 'currency_iso_cd', 'compromised')","(109, 0.0, '0')",0.7607655502392344,209.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'compromised')","(15, 109, 0.0, '0')",0.7607655502392344,209.0,1
+"('event_desc', 'mcc_code')","(75, '13')",0.76,125.0,1
+"('event_type_nm', 'event_desc', 'mcc_code')","(14, 75, '13')",0.76,125.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code')","(75, 0.0, '13')",0.76,125.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code')","(14, 75, 0.0, '13')",0.76,125.0,1
+"('event_desc',)","(113,)",0.759016393442623,610.0,1
+"('event_type_nm', 'event_desc')","(14, 113)",0.759016393442623,610.0,1
+"('event_desc', 'currency_iso_cd')","(113, 0.0)",0.7586206896551724,609.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd')","(14, 113, 0.0)",0.7586206896551724,609.0,1
+"('mcc_code', 'pos_cd')","('13', 1.0)",0.7565217391304347,115.0,1
+"('event_type_nm', 'mcc_code', 'pos_cd')","(14, '13', 1.0)",0.7565217391304347,115.0,1
+"('event_desc', 'mcc_code', 'pos_cd')","(75, '13', 1.0)",0.7565217391304347,115.0,1
+"('currency_iso_cd', 'mcc_code', 'pos_cd')","(0.0, '13', 1.0)",0.7565217391304347,115.0,1
+"('event_type_nm', 'event_desc', 'mcc_code', 'pos_cd')","(14, 75, '13', 1.0)",0.7565217391304347,115.0,1
+"('event_type_nm', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 0.0, '13', 1.0)",0.7565217391304347,115.0,1
+"('event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(75, 0.0, '13', 1.0)",0.7565217391304347,115.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'mcc_code', 'pos_cd')","(14, 75, 0.0, '13', 1.0)",0.7565217391304347,115.0,1
+"('event_desc', 'web_rdp_connection')","(113, 0.0)",0.7530864197530864,81.0,1
+"('event_type_nm', 'event_desc', 'web_rdp_connection')","(14, 113, 0.0)",0.7530864197530864,81.0,1
+"('event_desc', 'currency_iso_cd', 'web_rdp_connection')","(113, 0.0, 0.0)",0.7530864197530864,81.0,1
+"('event_type_nm', 'event_desc', 'currency_iso_cd', 'web_rdp_connection')","(14, 113, 0.0, 0.0)",0.7530864197530864,81.0,1
